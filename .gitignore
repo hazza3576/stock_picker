@@ -1,0 +1,13 @@
+# Data
+*.csv
+*.json
+*.parquet
+*.db
+*.sqlite
+
+# Local paths
+sharadar/
+
+# Python Junk
+__pycache--/
+.venv/
